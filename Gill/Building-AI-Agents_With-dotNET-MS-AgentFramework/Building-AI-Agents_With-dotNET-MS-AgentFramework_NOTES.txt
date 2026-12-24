@@ -2,4 +2,16 @@ Gill
 
 Building-AI-Agents_With-dotNET-MS-AgentFramework
 
+Develop an Event Assistant App for planning event(s)
 
+Dependencies include:
+  Azure Foundry (See README.txt) using OpenAI (also supports Anthropic Claude)
+  Environment variables for storing: ENDPOINT, DEPLOYMENT
+
+EventAssistant.AgentFramework.sln
+
++--- BACK UP ----+
+
+cd C:\src\NewStuff\pluralsite\Gill
+
+7zproject Building-AI-Agents_With-dotNET-MS-AgentFramework C:\Users\zombi\OneDrive\NewStuff\Pluralsight\Gill\Building-AI-Agents_With-dotNET-MS-AgentFramework
