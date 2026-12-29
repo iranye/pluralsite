@@ -10,6 +10,9 @@ Dependencies include:
 
 EventAssistant.AgentFramework.sln
 
+Within C# code, manage the 3 main components:
+  Session, Chat History Provider, and Application State
+
 +--- BACK UP ----+
 
 cd C:\src\NewStuff\pluralsite\Gill
